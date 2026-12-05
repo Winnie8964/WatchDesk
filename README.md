@@ -66,7 +66,9 @@ v1.4 补强：
 ## 构建
 
 ```bash
-./build.sh   # aapt2 + javac(JDK17) + d8 + zipalign + apksigner
+export WATCHDESK_STORE_PASS=你的签名口令
+export WATCHDESK_KEY_PASS=你的密钥口令   # 可与 store 口令相同
+bash build.sh   # aapt2 + javac(JDK17) + d8 + zipalign + apksigner
 ```
 
 产物：`WatchDesk.apk`（已签名，可直接安装）
